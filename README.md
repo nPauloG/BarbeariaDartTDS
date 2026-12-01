@@ -14,3 +14,7 @@ Aplicativo Flutter para gerenciamento de serviços de uma barbearia.
 - `lib/data/repositorio.dart`: carrega e salva os serviços no dispositivo.
 - `lib/utils/icones.dart`: escolhe o ícone correspondente ao tipo de serviço.
 - `pubspec.yaml`: define as dependências e configurações do projeto Flutter.
+
+## Observação
+
+O Aplicativo em questão requer a versão 3.50.1 do Flutter para poder funcionar. Verifique se a linguagem está atualizada antes de rodar o programa.
