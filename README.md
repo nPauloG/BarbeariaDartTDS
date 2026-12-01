@@ -21,6 +21,8 @@ O Aplicativo em questão requer a versão 3.50.1 do Flutter para poder funcionar
 
 ## Desenvolvido por
 
-| João Victor Figueiredo Moura Gomes | Paulo Gabriel Gomes Guesi |
+| João Victor Figueiredo Moura Gomes | 
+| :--- |
+| Paulo Gabriel Gomes Guesi |
 
 Com apoio da inteligência artificial para documentação e suporte técnico do código.
