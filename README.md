@@ -18,3 +18,7 @@ Aplicativo Flutter para gerenciamento de serviços de uma barbearia.
 ## Observação
 
 O Aplicativo em questão requer a versão 3.50.1 do Flutter para poder funcionar. Verifique se a linguagem está atualizada antes de rodar o programa.
+
+## Desenvolvido por
+
+João Victor Figueiredo Moura Gomes e Paulo Gabriel Gomes Guesi com apoio da inteligência artificial para documentação e suporte técnico do código.
